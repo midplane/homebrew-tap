@@ -9,4 +9,5 @@ brew install try
 
 ## Formulas
 
+- [`devhost`](Formula/devhost.rb) — [midplane/devhost](https://github.com/midplane/devhost)
 - [`try`](Formula/try.rb) — [midplane/simple-try](https://github.com/midplane/simple-try)
